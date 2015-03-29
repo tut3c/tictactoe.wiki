@@ -88,7 +88,6 @@ Das Event kann auch aus mehreren Quellen leben:
 
 - [JUGs DA/F/MA: 15.02.2014](http://jug-da.de/termine/tic-tac-toe/)
 - [JUGs DA/F/MA: 17.01.2015](http://jug-da.de/termine/17-01-2015-the-ultimate-tic-tac-toe-challenge/)
-- [JavaLand 2015/Community-Programm, 24./25.03.2015](http://www.javaland.eu/themen/startseite/programm/uebe-community-aktivitaeten.html)
 
 # Weitere Beiträge
 
